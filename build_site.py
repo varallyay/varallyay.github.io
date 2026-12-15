@@ -453,7 +453,8 @@ aplot = f"""
 
 <section class="band" id="screens"><div class="wrap">
   <h2>On every desktop</h2>
-  <div class="grid two" style="margin-top:24px">
+  <figure style="margin-top:24px"><img class="shot" src="img/aplot/aplot-macos-text-tools.webp" width="2000" height="1299" alt="APlot 1.12 on macOS in dark mode: the text toolbar with bold, italic, underline, alignment and a symbol palette above a graph of data with error bars, a rotated text box with an integral sign, and Greek letters in the title and axis label" loading="lazy"><figcaption>macOS, APlot 1.12: rich text on the diagram, with a symbol palette, Greek letters, superscripts, an underlined title and a rotated text box over data with error bars.</figcaption></figure>
+  <div class="grid two" style="margin-top:20px">
     <figure><img class="shot" src="img/aplot/aplot-macos.webp" width="2000" height="1299" alt="APlot on macOS editing two graphs: a spectrum with phase on a second Y axis and a d-scan colour map" loading="lazy"><figcaption>macOS: two graphs of one project, a double-Y spectrum and a d-scan trace.</figcaption></figure>
     <figure><img class="shot" src="img/aplot/aplot-windows.webp" width="1600" height="1000" alt="APlot on Windows editing a colour surface plot of a simulated field with a logarithmic colour bar" loading="lazy"><figcaption>Windows: editing a colour surface with a logarithmic colour scale.</figcaption></figure>
     <figure><img class="shot" src="img/aplot/aplot-linux.webp" width="2000" height="1168" alt="APlot on Ubuntu with the axes properties window open beside a damped oscillation plot" loading="lazy"><figcaption>Linux: axis properties next to the graph.</figcaption></figure>
@@ -549,24 +550,35 @@ faith = f"""
     <p class="muted">Általában az első mondat egy rövid összefoglalása az adott műsor anyagának, utána részletesebben megtalálhatók azok a kérdések, illetve témakörök, amelyekről az adott adás szólt.</p>
   </div>
   <div class="card" style="gap:14px">
-    <span class="tag">Frissítés: 2025. december 21.</span>
-    <div style="display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:18px;align-items:start">
-      <img src="img/site/book-cover.webp" width="533" height="800" alt="Az Isten útjai című könyv borítója" style="border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.2)">
+    <span class="tag">Új: második kiadás · 2026. december 15.</span>
+    <div style="display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:18px;align-items:start">
+      <img src="img/site/book-cover-2.webp" width="671" height="1000" alt="Az Isten útjai második, javított és bővített kiadásának borítója: Van Eyck genti oltárának Bárány-imádása zöld keretben" style="border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.2)">
       <div>
         <h3>Isten útjai</h3>
-        <p>Időközben útjára indítottam egy cikksorozatot a Ligeti Ívekben, amely erőteljesen épít A hit kapuja című adás tartalmára és stílusára (kérdések és válaszok). Az első 12 cikkből megszületett egy rövid könyv.</p>
+        <p style="margin-bottom:.6em"><b>Második, javított és bővített kiadás, 2026</b></p>
+        <p>Időközben útjára indítottam egy cikksorozatot a Ligeti Ívekben, amely erőteljesen épít A hit kapuja című adás tartalmára és stílusára (kérdések és válaszok). Ezekből a cikkekből született meg az Isten útjai.</p>
       </div>
     </div>
+    <p class="muted" style="margin:0">Írások a Teremtő Isten által létrehozott világról és a bennünk azzal kapcsolatban megfogalmazódó kérdésekről: hit és tudomány, a Szentírás, az Egyház, a szenvedés és a keresztény élet kérdései 24 fejezetben.</p>
     <div class="btns">
-      {btn("https://drive.google.com/file/d/1xUyTN3mzo8p3hzmPHeiJr-FQtGr8GlE5/view?usp=drive_link", "Online olvasás / PDF", "doc", solid=True)}
-      {btn("https://drive.google.com/file/d/1GqQLvoWkxYms_zB5-jS5utGu4JmiJohS/view?usp=drive_link", "EPUB", "down")}
-      {btn("https://drive.google.com/file/d/1v0ROpy--chqazwxDlNQvoOEjY-hi68ak/view?usp=drive_link", "Borítókép", "out")}
+      {btn("books/Varallyay_Isten_utjai_2.kiad_2026.epub", "EPUB letöltése (2. kiadás)", "down", solid=True)}
+    </div>
+    <div style="border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:grid;grid-template-columns:minmax(0,64px) minmax(0,1fr);gap:14px;align-items:start">
+      <img src="img/site/book-cover.webp" width="533" height="800" alt="Az Isten útjai első kiadásának borítója" style="border-radius:4px">
+      <div>
+        <p style="margin:0 0 8px"><b>Első kiadás, 2025</b> <span class="muted">– az első 12 cikkből készült rövid könyv</span></p>
+        <div class="btns">
+          {btn("https://drive.google.com/file/d/1xUyTN3mzo8p3hzmPHeiJr-FQtGr8GlE5/view?usp=drive_link", "Online olvasás / PDF", "doc")}
+          {btn("https://drive.google.com/file/d/1GqQLvoWkxYms_zB5-jS5utGu4JmiJohS/view?usp=drive_link", "EPUB", "down")}
+          {btn("https://drive.google.com/file/d/1v0ROpy--chqazwxDlNQvoOEjY-hi68ak/view?usp=drive_link", "Borítókép", "out")}
+        </div>
+      </div>
     </div>
   </div>
 </div></section>
 """
 page("faith.html", "Faith", "Hit: A hit kapuja műsorainak kereshető tartalomjegyzéke és az Isten útjai című könyv (magyarul).", faith,
-     "Personal page about faith, written in Hungarian: a candle-lit church photo header, a reflection on a weekly Catholic radio programme with a link to a searchable spreadsheet index of its episodes, and a short book offered as PDF and EPUB.")
+     "Personal page about faith, written in Hungarian: a candle-lit church photo header, a reflection on a weekly Catholic radio programme with a link to a searchable spreadsheet index of its episodes, and a book in two editions, offered for download as EPUB and PDF.")
 
 # ---------------------------------------------------------------- Awards
 awards = title_band("Awards", "Recognition for research and development work.") + """
