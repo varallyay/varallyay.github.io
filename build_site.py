@@ -561,8 +561,10 @@ faith = f"""
     </div>
     <p class="muted" style="margin:0">Írások a Teremtő Isten által létrehozott világról és a bennünk azzal kapcsolatban megfogalmazódó kérdésekről: hit és tudomány, a Szentírás, az Egyház, a szenvedés és a keresztény élet kérdései 24 fejezetben.</p>
     <div class="btns">
-      {btn("books/Varallyay_Isten_utjai_2.kiad_2026.epub", "EPUB letöltése (2. kiadás)", "down", solid=True)}
+      {btn("books/Varallyay_Isten_utjai_2.kiad_2026.pdf", "Online olvasás / PDF (2. kiadás)", "doc", solid=True)}
+      {btn("books/Varallyay_Isten_utjai_2.kiad_2026.epub", "EPUB (2. kiadás)", "down")}
     </div>
+    <p class="muted" style="margin:0;font-size:14px">A PDF a böngészőben megnyílik és online olvasható (215 oldal, 5,4 MB); az EPUB e-könyv-olvasóra tölthető le.</p>
     <div style="border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:grid;grid-template-columns:minmax(0,64px) minmax(0,1fr);gap:14px;align-items:start">
       <img src="img/site/book-cover.webp" width="533" height="800" alt="Az Isten útjai első kiadásának borítója" style="border-radius:4px">
       <div>
