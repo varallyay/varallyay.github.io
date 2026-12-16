@@ -565,6 +565,11 @@ faith = f"""
       {btn("books/Varallyay_Isten_utjai_2.kiad_2026.epub", "EPUB (2. kiadás)", "down")}
     </div>
     <p class="muted" style="margin:0;font-size:14px">A PDF a böngészőben megnyílik és online olvasható (215 oldal, 5,4 MB); az EPUB e-könyv-olvasóra tölthető le.</p>
+    <p style="margin:0"><b>E-könyv-áruházakban is elérhető:</b></p>
+    <div class="btns">
+      {btn("https://play.google.com/store/books/details/Zoltan_Varallyay_Isten_%C3%BAtjai_2_jav%C3%ADtott_%C3%A9s_b%C5%91v%C3%ADtet?id=Lto-EgAAQBAJ", "Google Play Könyvek", "out")}
+      {btn("https://books.apple.com/us/book/id6847663635", "Apple Books", "out")}
+    </div>
     <div style="border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:grid;grid-template-columns:minmax(0,64px) minmax(0,1fr);gap:14px;align-items:start">
       <img src="img/site/book-cover.webp" width="533" height="800" alt="Az Isten útjai első kiadásának borítója" style="border-radius:4px">
       <div>
@@ -580,7 +585,7 @@ faith = f"""
 </div></section>
 """
 page("faith.html", "Faith", "Hit: A hit kapuja műsorainak kereshető tartalomjegyzéke és az Isten útjai című könyv (magyarul).", faith,
-     "Personal page about faith, written in Hungarian: a candle-lit church photo header, a reflection on a weekly Catholic radio programme with a link to a searchable spreadsheet index of its episodes, and a book in two editions, offered for download as EPUB and PDF.")
+     "Personal page about faith, written in Hungarian: a candle-lit church photo header, a reflection on a weekly Catholic radio programme with a link to a searchable spreadsheet index of its episodes, and a book in two editions, offered for download as EPUB and PDF and sold on Google Play Books and Apple Books.")
 
 # ---------------------------------------------------------------- Awards
 awards = title_band("Awards", "Recognition for research and development work.") + """
