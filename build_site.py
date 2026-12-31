@@ -371,7 +371,7 @@ def codebox(code, label):
 aplot = f"""
 <section class="hero band deep"><div class="wrap">
   <div>
-    <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px"><img src="img/aplot/icon.png" width="72" height="72" alt="APlot icon: two broadened optical spectra" style="border-radius:16px;background:#fff;padding:6px"><span class="muted" style="font-size:15px">Version 1.16.0 · 27 December 2026 · GPL-3.0</span></div>
+    <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px"><img src="img/aplot/icon.png" width="72" height="72" alt="APlot icon: two broadened optical spectra" style="border-radius:16px;background:#fff;padding:6px"><span class="muted" style="font-size:15px">Version 1.16.2 · 31 December 2026 · GPL-3.0</span></div>
     <h1>APlot</h1>
     <p class="lead">An intuitive, open-source desktop visualizer for publication-ready scientific graphs. A spreadsheet and a click-to-edit page on top of matplotlib, for Windows, macOS and Linux.</p>
     <div class="btns" style="margin-top:22px">
@@ -381,8 +381,8 @@ aplot = f"""
     </div>
   </div>
   <figure>
-    <img src="img/aplot/aplot-session-macos.webp" width="2000" height="1211" alt="An APlot 1.16.0 session on macOS: the spreadsheet with axis switches above every column, three graph windows, and the right-click menu of a graph open at Apply colour palette with eight palettes">
-    <figcaption>APlot 1.16.0 on macOS: the spreadsheet (left), several graphs of one project, and the right-click menu that applies a colour palette, here the colorblind-safe Okabe-Ito.</figcaption>
+    <img src="img/aplot/aplot-session-macos.webp" width="2000" height="1125" alt="An APlot 1.16.2 session on macOS: the spreadsheet with axis switches above every column, three graph windows showing a damped oscillation, a fit with error bars and a shaded band, and a streamplot with a colour bar, and the About APlot window">
+    <figcaption>APlot 1.16.2 on macOS: the spreadsheet (top left) and three graphs of one project: a damped oscillation, measurements with error bars and fitted curves, and a streamplot with a colour bar.</figcaption>
   </figure>
 </div></section>
 
