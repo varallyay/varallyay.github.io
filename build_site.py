@@ -387,7 +387,7 @@ aplot = f"""
 </div></section>
 
 <nav class="scroll" aria-label="On this page" style="border-bottom:1px solid var(--line);padding:6px max(5vw,16px)"><div class="wrap" style="display:flex;gap:4px;white-space:nowrap">
-  <a class="btn" style="border:0" href="#overview">Overview</a><a class="btn" style="border:0" href="#features">Features</a><a class="btn" style="border:0" href="#defaults">Defaults</a><a class="btn" style="border:0" href="#batch">Scripting</a><a class="btn" style="border:0" href="#screens">Screenshots</a><a class="btn" style="border:0" href="#install">Install</a><a class="btn" style="border:0" href="#cite">Cite</a>
+  <a class="btn" style="border:0" href="#overview">Overview</a><a class="btn" style="border:0" href="#features">Features</a><a class="btn" style="border:0" href="#screens">Screenshots</a><a class="btn" style="border:0" href="#defaults">Defaults</a><a class="btn" style="border:0" href="#batch">Scripting</a><a class="btn" style="border:0" href="#install">Install</a><a class="btn" style="border:0" href="#cite">Cite</a>
 </div></nav>
 
 <section class="band" id="overview"><div class="wrap split" style="align-items:start">
@@ -407,7 +407,34 @@ aplot = f"""
 
 <section class="band alt" id="features"><div class="wrap">
   <h2>What it does</h2>
+  <figure style="margin-top:24px"><img class="shot" src="img/aplot/aplot-colour-palette.webp" width="2000" height="1211" alt="An APlot 1.16.0 session on macOS: the spreadsheet with axis switches above every column, three graph windows, and the right-click menu of a graph open at Apply colour palette with eight palettes" loading="lazy"><figcaption>The right-click menu of a graph applies a colour palette to all its curves, here the colorblind-safe Okabe-Ito (APlot 1.16.0 on macOS).</figcaption></figure>
   <div class="grid three" style="margin-top:24px">{''.join(f'<div class="card"><h3>{t}</h3><p>{d}</p></div>' for t, d in FEATURES)}</div>
+
+  <h2 id="screens" style="margin-top:72px">A closer look</h2>
+  <div class="split" style="margin-top:24px">
+    <figure><img class="shot" src="img/aplot/aplot-plot-menu.webp" width="1273" height="1510" alt="The Plot drop-down menu of APlot listing 24 plot types with icons, with Violin Plot highlighted and a tooltip showing the columns it needs and a small example table" loading="lazy"></figure>
+    <div>
+      <h3 style="font-size:24px">Every plot type in one menu</h3>
+      <p>The <em>Plot</em> button drops down all 24 plot types: lines and scatter, bars, error bars, histograms, box and violin plots, contours, colour surfaces, streamplots, 3D and pie charts.</p>
+      <p>Rest the pointer on a type and a tooltip explains which columns it needs, with a small example table. Here the violin plot takes one column of raw values per sample and no X column.</p>
+    </div>
+  </div>
+  <div class="split" style="margin-top:56px">
+    <div>
+      <h3 style="font-size:24px">All windows within reach</h3>
+      <p>The <em>Window</em> menu lists the spreadsheet and every diagram of the project, and you can open it at any time. Closing a diagram does not delete it: it stays in the list, and choosing it opens it again.</p>
+      <p><em>Open All Closed Diagrams</em> brings them all back at once, and <kbd>F6</kbd> switches between the open windows.</p>
+    </div>
+    <figure><img class="shot" src="img/aplot/aplot-window-menu.webp" width="1323" height="706" alt="The Window menu of APlot: the spreadsheet, five closed diagrams that can be opened again, and the highlighted command Open All Closed Diagrams" loading="lazy"></figure>
+  </div>
+  <div class="split" style="margin-top:56px">
+    <figure><img class="shot" src="img/aplot/aplot-origin-import.webp" width="2000" height="1499" alt="A ten-year-old OriginLab project imported into APlot: the sheet of dates and serial numbers, tabs with the linear fits, and the graph of Nikon F100 serial numbers over the years with a fitted line" loading="lazy"></figure>
+    <div>
+      <h3 style="font-size:24px">Old Origin projects open again</h3>
+      <p>This OriginLab project file (<code>.opj</code>) was created ten years ago. APlot imported its tables as sheets, including the results of the linear fits, and its graph as a diagram that can be edited like any other.</p>
+      <p>Use <em>File › Import other projects</em>, or drop the file onto the window. The newer <code>.opju</code> format and GraphPad Prism files are read too.</p>
+    </div>
+  </div>
 </div></section>
 
 <section class="band" id="defaults"><div class="wrap">
@@ -451,34 +478,8 @@ aplot = f"""
   {codebox(API, "Python example")}
 </div></section>
 
-<section class="band" id="screens"><div class="wrap">
-  <h2>A closer look</h2>
-  <div class="split" style="margin-top:24px">
-    <figure><img class="shot" src="img/aplot/aplot-plot-menu.webp" width="1273" height="1510" alt="The Plot drop-down menu of APlot listing 24 plot types with icons, with Violin Plot highlighted and a tooltip showing the columns it needs and a small example table" loading="lazy"></figure>
-    <div>
-      <h3 style="font-size:24px">Every plot type in one menu</h3>
-      <p>The <em>Plot</em> button drops down all 24 plot types: lines and scatter, bars, error bars, histograms, box and violin plots, contours, colour surfaces, streamplots, 3D and pie charts.</p>
-      <p>Rest the pointer on a type and a tooltip explains which columns it needs, with a small example table. Here the violin plot takes one column of raw values per sample and no X column.</p>
-    </div>
-  </div>
-  <div class="split" style="margin-top:56px">
-    <div>
-      <h3 style="font-size:24px">All windows within reach</h3>
-      <p>The <em>Window</em> menu lists the spreadsheet and every diagram of the project, and you can open it at any time. Closing a diagram does not delete it: it stays in the list, and choosing it opens it again.</p>
-      <p><em>Open All Closed Diagrams</em> brings them all back at once, and <kbd>F6</kbd> switches between the open windows.</p>
-    </div>
-    <figure><img class="shot" src="img/aplot/aplot-window-menu.webp" width="1323" height="706" alt="The Window menu of APlot: the spreadsheet, five closed diagrams that can be opened again, and the highlighted command Open All Closed Diagrams" loading="lazy"></figure>
-  </div>
-  <div class="split" style="margin-top:56px">
-    <figure><img class="shot" src="img/aplot/aplot-origin-import.webp" width="2000" height="1499" alt="A ten-year-old OriginLab project imported into APlot: the sheet of dates and serial numbers, tabs with the linear fits, and the graph of Nikon F100 serial numbers over the years with a fitted line" loading="lazy"></figure>
-    <div>
-      <h3 style="font-size:24px">Old Origin projects open again</h3>
-      <p>This OriginLab project file (<code>.opj</code>) was created ten years ago. APlot imported its tables as sheets, including the results of the linear fits, and its graph as a diagram that can be edited like any other.</p>
-      <p>Use <em>File › Import other projects</em>, or drop the file onto the window. The newer <code>.opju</code> format and GraphPad Prism files are read too.</p>
-    </div>
-  </div>
-
-  <h2 style="margin-top:72px">On every desktop</h2>
+<section class="band" id="desktops"><div class="wrap">
+  <h2>On every desktop</h2>
   <figure style="margin-top:24px"><img class="shot" src="img/aplot/aplot-macos-text-tools.webp" width="2000" height="1299" alt="APlot 1.12 on macOS in dark mode: the text toolbar with bold, italic, underline, alignment and a symbol palette above a graph of data with error bars, a rotated text box with an integral sign, and Greek letters in the title and axis label" loading="lazy"><figcaption>macOS, APlot 1.12: rich text on the diagram, with a symbol palette, Greek letters, superscripts, an underlined title and a rotated text box over data with error bars.</figcaption></figure>
   <div class="grid two" style="margin-top:20px">
     <figure><img class="shot" src="img/aplot/aplot-macos.webp" width="2000" height="1299" alt="APlot on macOS editing two graphs: a spectrum with phase on a second Y axis and a d-scan colour map" loading="lazy"><figcaption>macOS: two graphs of one project, a double-Y spectrum and a d-scan trace.</figcaption></figure>
